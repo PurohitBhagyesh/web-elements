@@ -20,6 +20,20 @@
 
 ---
 
+## Contents
+
+- [✨ What this project does](#-what-this-project-does)
+- [📊 Repository snapshot](#-repository-snapshot)
+- [⚡ 1-Line Bash Install](#-1-line-bash-install)
+- [📁 Repository Structure](#-repository-structure)
+- [💡 Why indie developers choose this](#-why-indie-developers-choose-this)
+- [📦 What's inside](#-whats-inside)
+- [🚀 Quickstart](#-quickstart)
+- [🎛 Live dynamic editing](#-live-dynamic-editing)
+- [🎨 Theming & CSS variables](#-theming--css-variables)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+
 ## ✨ What this project does
 
 Web Elements is a lightweight toolkit of floating widgets built for creators, indie hackers, and small teams who want to monetize and grow without bloated third-party SDKs.
